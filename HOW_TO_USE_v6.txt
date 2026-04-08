@@ -1,0 +1,46 @@
+╔══════════════════════════════════════════════════════════════╗
+║      DEVOPS GHOST v6 — INTERVIEW ASSISTANT ULTIMATE          ║
+║      Mahamad Ajharuddin Mulla | Senior DevOps Engineer       ║
+╚══════════════════════════════════════════════════════════════╝
+
+612 Q&A | PERMANENT EDITS | LOCAL DB | 🔒 INVISIBLE IN SCREEN SHARE
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INSTALL — DOUBLE-CLICK CLICK_ME_TO_INSTALL.bat
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Press Ctrl+Space after install to open the app.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔒 SCREEN SHARE INVISIBLE — Zoom, Teams, WebEx
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BUG IN PREVIOUS VERSION:
+  Used winfo_id() which returns the INNER FRAME hwnd.
+  SetWindowDisplayAffinity needs the REAL top-level hwnd.
+  Result: API call got wrong window — protection did nothing.
+
+FIX IN THIS VERSION:
+  Uses FindWindowW(title) — finds the REAL top-level hwnd.
+  Falls back to EnumWindows scan if FindWindowW fails.
+  Sets correct ctypes arg/return types (HWND, DWORD, BOOL).
+  Called at startup (300ms + 1000ms) and on every Ctrl+Space.
+
+HOW IT WORKS:
+  YOU  → See the app perfectly on your monitor
+  Zoom → Sees solid BLACK where the app is
+  Teams → App completely invisible (black area)
+  WebEx → App completely invisible (black area)
+  Print Screen → Captures black only
+
+REQUIREMENT: Windows 10 v2004 (May 2020) or Windows 11
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+HOTKEYS: Ctrl+Space=Show/Hide  Ctrl+M=Voice  Esc=Hide
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💾 ALL EDITS PERMANENT — DevOps Ghost Data folder
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+C:\Users\YOUR_NAME\DevOps Ghost Data\
+  custom_qa.json       ← uploaded + custom Q&A
+  devops_ghost.db      ← SQLite backup
+  edited_builtin.json  ← built-in entry edits
