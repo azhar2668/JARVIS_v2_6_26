@@ -1,0 +1,69 @@
+╔══════════════════════════════════════════════════════════════╗
+║      DEVOPS GHOST v7 — INTERVIEW ASSISTANT ULTIMATE          ║
+║      Mahamad Ajharuddin Mulla | Senior DevOps Engineer       ║
+╚══════════════════════════════════════════════════════════════╝
+
+612 Q&A | PERMANENT EDITS | LOCAL DB | 🔒 INVISIBLE IN SCREEN SHARE
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+INSTALL — DOUBLE-CLICK CLICK_ME_TO_INSTALL.bat
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Press Ctrl+Space after install to open the app.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔒 SCREEN SHARE INVISIBLE — Zoom, Teams, WebEx
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+HOW IT WORKS:
+  YOU  → See the app perfectly on your monitor
+  Zoom → Sees solid BLACK where the app is
+  Teams → App completely invisible (black area)
+  WebEx → App completely invisible (black area)
+  Print Screen → Captures black only
+
+REQUIREMENT: Windows 10 v2004 (May 2020) or Windows 11
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+HOTKEYS: Ctrl+Space=Show/Hide  Ctrl+M=Voice  Esc=Hide
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🐛 BUGS FIXED IN v7
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. SEARCH BUG FIXED — Custom Q&A entries now appear in search
+   results correctly. A corrupted regex byte (\x08 instead of
+   \b) was silently breaking auto-tag generation, causing
+   custom entries to only match on "devops" keyword regardless
+   of their actual topic.
+
+2. DUPLICATE SAVE FIXED — Rapid double-click on SAVE button
+   no longer creates duplicate entries. A 800ms guard flag
+   prevents re-entry into the save function.
+
+3. SYNTAX BUG FIXED — A literal newline inside a dialog string
+   caused crashes on some Python versions. Fixed.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💾 ALL EDITS PERMANENT — DevOps Ghost Data folder
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+C:\Users\YOUR_NAME\DevOps Ghost Data\
+  custom_qa.json       ← uploaded + custom Q&A
+  devops_ghost.db      ← SQLite backup
+  edited_builtin.json  ← built-in entry edits
+  custom_arch.json     ← custom architecture diagrams
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🏗 ARCHITECTURES TAB — ADD/EDIT/DELETE YOUR OWN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Click + Add to create a custom ASCII architecture diagram.
+Click ✏ Edit to modify your own diagrams.
+Click 🗑 Del to remove custom diagrams.
+Built-in diagrams (Jenkins, K8s, AWS, Docker etc.) are
+read-only — use Add to create variations.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✏ MY Q&A TAB — ADD CUSTOM QUESTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Fill in Category (e.g. "docker kubernetes"), Question,
+Short answer, and Full Answer — then click SAVE Q&A.
+Your entry will immediately appear in Search results.
+Same question cannot be saved twice (duplicate protection).
