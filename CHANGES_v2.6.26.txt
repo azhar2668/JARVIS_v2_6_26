@@ -1,0 +1,19 @@
+JARVIS v2.6.26 - changes (base = v2.6.25 faster_endpoint, which already contains everything from v2.6.20: resume/Doc 24, +91 9880019951, 41 resume Q&A)
+
+MERGE
+- v2.6.20 vs v2.6.25 diffed: v2.6.25 is a strict superset (resume, _RESUME_QA, _DEVOPS_QA, _CHECKLIST_QA identical). Used v2.6.25 + openwhispr/ + eyecontact/ as base.
+
+MIC BUGS FIXED (jarvis_v9.py, openwhispr_stt.py)
+1. Two engines fought for the mic: the PTT VoiceEngine (auto-warmed every 8 s, never recording unless a key was held) AND the always-listen engine. Now _voice_warm no longer opens the PTT engine (config voice_ptt_warm=true restores it). The always-listen engine is the single owner of the mic and records everything.
+2. Shift/Space hold-to-TALK replaced by hold-to-MUTE: hold Shift or Space (>=0.2 s) = capture stops while you talk; release = capture resumes. New GlobalHotkeys callbacks on_mute/on_unmute; new engine method set_muted(); audio is dropped while muted (tested: muted segment never reaches the transcriber).
+3. Shift/Space no longer gated on JARVIS window being visible/focused -> works while Zoom/Teams has focus and while JARVIS is hidden. Still ignored while typing in JARVIS's input box.
+4. Mute does NOT expand/show the JARVIS window (stealth unchanged). Only the label text changes.
+5. Ctrl push-to-talk and mic button kept; the always-on engine is paused during them so nothing is double-captured.
+6. "Records everything": filler filter relaxed from <3 words to only single-word fillers (questions always pass).
+7. UI labels updated: "Always listening - hold Shift/Space = mute while I talk - Ctrl = push-to-talk".
+8. VERSION 2.6.26.
+
+NOT CHANGED: stealth code, eye-contact module, OpenWhispr server/binaries, resume content, API/provider code.
+
+INSTALL: run install.bat from this folder (it copies to %USERPROFILE%\JARVIS), then check %USERPROFILE%\.jarvis_openwhispr\voice.log.
+Not tested on real Windows hardware - hotkey/mic path verified by compile + simulated engine loop only.
